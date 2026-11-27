@@ -8,6 +8,8 @@ Data is linked to on the [Corpora-for-Lay-Summarisation Repository](https://gith
 
 Extract the dataset folders into a 'data' folder ('main/data/plos' and 'main/data/elife') to use the project code.
 
+Figure 3 is hard to recreate, since POS-tagging is slow, but can optionally be done on a sample of the data. See notebooks/Figure_3.ipynb.
+
 ## The authors' claims
 
 Results to be reproduced, with relevant exerpts from the paper.
