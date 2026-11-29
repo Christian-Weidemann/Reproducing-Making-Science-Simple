@@ -30,3 +30,6 @@ Results to be reproduced, with relevant exerpts from the paper.
 > "(...) lay summaries consistently contain more novel n-grams than abstracts across both datasets. However, the lay summaries of eLife (...) appear to be significantly more abstractive."
 
 ## Our findings
+
+Our replication supports the authors’ findings about readability, content
+word patterns and abstractiveness in the PLOS and eLife datasets. See details in our [reproducibility report](https://drive.google.com/file/d/1VsrFJjTvMdzSKmPXB5cRXwHHG5E7zyUM/view?usp=sharing).
