@@ -3,16 +3,16 @@ We reproduce results from the paper "Making Science Simple: Corpora for the Lay 
 
 Specifically, we reproduce table 2, figure 3 and figure 4. These results compare the PLOS and eLife datasets in terms of readability of abstracts and summaries (table 2), overlap between words and POS-classes between abstracts and summaries (figure 3) and abstractiveness of vocabulary between the two summary datasets (figure 4).
 
-## Data
+## Data and usage
 Data is linked to on the [Corpora-for-Lay-Summarisation Repository](https://github.com/TGoldsack1/Corpora_for_Lay_Summarisation/tree/main) and includes the PLOS and eLife datasets.
 
 Extract the dataset folders into a 'data' folder ('main/data/plos' and 'main/data/elife') to use the project code.
 
-Figure 3 is hard to recreate, since POS-tagging is slow, but can optionally be done on a sample of the data. See notebooks/Figure_3.ipynb.
+Run the notebooks 'Table_2.ipynb', 'Figure_3.ipynb' and 'Figure_4.ipynb' to reproduce our results. Figure 3 takes longer to produce since POS-tagging is slow, but it can optionally be made from a sample of the data.
 
 ## Reproduction of figures
 
-Our replication supports the authors’ findings about readability, content
+Our reproduction supports the authors’ findings about readability, content
 word patterns and abstractiveness in the PLOS and eLife datasets. See details in our [reproducibility report](https://drive.google.com/file/d/1VsrFJjTvMdzSKmPXB5cRXwHHG5E7zyUM/view?usp=sharing). Side-by-side views of original and reproduced figures are shown below.
 
 ### Table 2
