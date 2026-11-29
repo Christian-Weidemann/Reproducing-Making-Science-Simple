@@ -16,13 +16,13 @@ Our replication supports the authors’ findings about readability, content
 word patterns and abstractiveness in the PLOS and eLife datasets. See details in our [reproducibility report](https://drive.google.com/file/d/1VsrFJjTvMdzSKmPXB5cRXwHHG5E7zyUM/view?usp=sharing). Side-by-side views of original and reproduced figures are shown below.
 
 ### Table 2
-<img src="findings/side-by-side/Table_2.png" alt="Table 2" style="width: 400px;"/>
+<img src="findings/side-by-side/Table_2.png" alt="Table 2" style="width: 8000px;"/>
 
 ### Figure 3
 <img src="findings/side-by-side/Figure_3.png" alt="Figure 3" style="width: 8000px;"/>
 
 ### Figure 4
-<img src="findings/side-by-side/Figure_4.png" alt="Figure 4" style="width: 400px;"/>
+<img src="findings/side-by-side/Figure_4.png" alt="Figure 4" style="width: 8000px;"/>
 
 
 
